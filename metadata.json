@@ -1,0 +1,6 @@
+{
+  "name": "AKSARA OSIS",
+  "description": "Aplikasi web responsif AKSARA (Aspirasi, Karya, dan Suara Siswa) untuk OSIS lengkap dengan Event & Proker, Ruang Info & Kas, Al-Qur'an Digital 114 Surah, dan E-KTA QR Code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
